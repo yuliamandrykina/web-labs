@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachinder - Головна</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header wrap">
+    <div class="header-row">
+        <h1 class="brand">Teachinder</h1>
+        <div class="search-panel">
+            <input type="text" placeholder="Name, note or age to search">
+            <button class="btn-find">Search</button>
+        </div>
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#teachers">Teachers</a></li>
+            <li><a href="#statistics">Statistics</a></li>
+            <li><a href="#favorites">Favorites</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <button class="btn-ghost" onclick="openModal('modal-add')">Add teacher</button>
+    </nav>
+</header>
+
+<main class="wrap">
+    <section id="teachers" class="section-top">
+        <h2 class="sec-heading">Top Teachers</h2>
+        <div class="filter-row">
+            <label>Age <select><option>18-25</option><option>26-35</option><option>36-50</option></select></label>
+            <label>Region <select><option>Europe</option><option>USA</option></select></label>
+            <label>Sex <select><option>Male</option><option>Female</option></select></label>
+            <label><input type="checkbox"> Only with photo</label>
+            <label><input type="checkbox"> Only favorites</label>
+        </div>
+
+        <div class="card-grid">
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://monarcheducation.co.uk/wp-content/uploads/2024/02/AdobeStock_277896574-scaled-e1709200989587.jpeg" alt="Ihor Tkachuk">
+                    </div>
+                </div>
+                <h3>Ihor <br>Tkachuk</h3>
+                <p class="discipline">Chemistry</p>
+                <p class="location">Ukraine</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://acacia.edu/wp-content/uploads/2023/07/young-woman-teacher-wearing-glasses-sitting-school-desk-front-blackboard-classroom-checking-class-register-looking-camera-smiling-cheerfully-min-scaled-1.jpg" alt="Pragg Ramesh">
+                    </div>
+                </div>
+                <h3>Pragg <br>Ramesh</h3>
+                <p class="discipline">Chess</p>
+                <p class="location">India</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://img.freepik.com/free-photo/confident-crossing-hands-young-female-teacher-wearing-glasses-holding-pointer-sitting-desk-with-school-tools-classroom_141793-133276.jpg?semt=ais_hybrid&w=740&q=80" alt="Floor Jansen">
+                    </div>
+                    <span class="star-badge">&#9733;</span>
+                </div>
+                <h3>Floor <br>Jansen</h3>
+                <p class="discipline">Vocal</p>
+                <p class="location">Denmark</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://c8.alamy.com/comp/D2EPRE/professional-male-teacher-using-laptop-in-classroom-D2EPRE.jpg" alt="John Burke">
+                    </div>
+                </div>
+                <h3>John <br>Burke</h3>
+                <p class="discipline">Computer Science</p>
+                <p class="location">Belgium</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://thumbs.dreamstime.com/b/serious-male-teacher-formal-wear-holding-wooden-pointer-front-chalkboard-equations-155809695.jpg" alt="Ari Tang">
+                    </div>
+                    <span class="star-badge">&#9733;</span>
+                </div>
+                <h3>Ari <br>Tang</h3>
+                <p class="discipline">Biology</p>
+                <p class="location">China</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhxWGZdG-mTgujQM2rH4yQlIkKdMIOsgq74Q&s" alt="Rachel Andrew">
+                    </div>
+                </div>
+                <h3>Rachel <br>Andrew</h3>
+                <p class="discipline">Medicine</p>
+                <p class="location">UK</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring monogram">
+                        <span>A.M</span>
+                    </div>
+                </div>
+                <h3>Anna <br>Muzychuk</h3>
+                <p class="discipline">Chess</p>
+                <p class="location">Belarus</p>
+            </article>
+
+            <article class="person-card" onclick="openModal('modal-info')">
+                <div class="pic-wrap">
+                    <div class="pic-ring monogram">
+                        <span>R.L</span>
+                    </div>
+                </div>
+                <h3>Radoslaw <br>Ljuboevic</h3>
+                <p class="discipline">Physics</p>
+                <p class="location">Poland</p>
+            </article>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="statistics" class="section-stats">
+        <h2>Statistics</h2>
+        <div class="tbl-scroll">
+            <table class="data-table">
+                <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Speciality</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Nationality</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr><td>Daisy Alexander</td><td>Chemistry</td><td>28</td><td>Female</td><td>Vietnam</td></tr>
+                <tr><td>Julia Bradley</td><td>Math</td><td>26</td><td>Female</td><td>USA</td></tr>
+                <tr><td>Rita Hart</td><td>Art</td><td>41</td><td>Female</td><td>Ireland</td></tr>
+                <tr><td>Jonathan Jacobs</td><td>Math</td><td>32</td><td>Male</td><td>England</td></tr>
+                <tr><td>Nathaniel White</td><td>Computer Science</td><td>37</td><td>Male</td><td>Austria</td></tr>
+                <tr><td>Frank Medina</td><td>English</td><td>43</td><td>Male</td><td>Italy</td></tr>
+                <tr><td>Ella Curtis</td><td>Chess</td><td>34</td><td>Female</td><td>USA</td></tr>
+                <tr><td>Claire Simmmons</td><td>Art</td><td>38</td><td>Female</td><td>Netherlands</td></tr>
+                <tr><td>Benjamin Knight</td><td>Biology</td><td>44</td><td>Male</td><td>Scotland</td></tr>
+                <tr><td>Norma Rose</td><td>Statistics</td><td>36</td><td>Female</td><td>France</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="pages">
+            <a href="#" class="current">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span>...</span>
+            <a href="#">Last</a>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="favorites" class="section-favs">
+        <h2>Favorites</h2>
+        <div class="carousel">
+            <button class="nav-btn nav-btn--prev">&#10094;</button>
+
+            <div class="cards-strip">
+                <article class="person-card" onclick="openModal('modal-info')">
+                    <div class="pic-wrap">
+                        <div class="pic-ring">
+                            <img src="https://monarcheducation.co.uk/wp-content/uploads/2024/02/AdobeStock_277896574-scaled-e1709200989587.jpeg" alt="Ihor Tkachuk">
+                        </div>
+                    </div>
+                    <h3>Ihor<br>Tkachuk</h3>
+                    <p class="location">Ukraine</p>
+                </article>
+
+                <article class="person-card" onclick="openModal('modal-info')">
+                    <div class="pic-wrap">
+                        <div class="pic-ring monogram">
+                            <span>A.M</span>
+                        </div>
+                    </div>
+                    <h3>Anna<br>Makarevich</h3>
+                    <p class="location">Belarus</p>
+                </article>
+
+                <article class="person-card" onclick="openModal('modal-info')">
+                    <div class="pic-wrap">
+                        <div class="pic-ring">
+                            <img src="https://c8.alamy.com/comp/D2EPRE/professional-male-teacher-using-laptop-in-classroom-D2EPRE.jpg" alt="John Burke">
+                        </div>
+                    </div>
+                    <h3>John<br>Burke</h3>
+                    <p class="location">Belgium</p>
+                </article>
+
+                <article class="person-card" onclick="openModal('modal-info')">
+                    <div class="pic-wrap">
+                        <div class="pic-ring">
+                            <img src="https://thumbs.dreamstime.com/b/serious-male-teacher-formal-wear-holding-wooden-pointer-front-chalkboard-equations-155809695.jpg" alt="Ari Tang">
+                        </div>
+                    </div>
+                    <h3>Ari<br>Tang</h3>
+                    <p class="location">China</p>
+                </article>
+
+                <article class="person-card" onclick="openModal('modal-info')">
+                    <div class="pic-wrap">
+                        <div class="pic-ring">
+                            <img src="https://img.freepik.com/free-photo/confident-crossing-hands-young-female-teacher-wearing-glasses-holding-pointer-sitting-desk-with-school-tools-classroom_141793-133276.jpg?semt=ais_hybrid&w=740&q=80" alt="Floor Jansen">
+                        </div>
+                    </div>
+                    <h3>Floor<br>Jansen</h3>
+                    <p class="location">Denmark</p>
+                </article>
+            </div>
+
+            <button class="nav-btn nav-btn--next">&#10095;</button>
+        </div>
+    </section>
+</main>
+
+<footer id="about" class="site-footer wrap">
+    <hr>
+        <div class="footer-copy">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A atque facere, hic impedit itaque molestiae sit tempore? Ea in mollitia natus rerum voluptates. Ea ex excepturi facere tempora. Aliquid asperiores hic impedit iusto natus quaerat ratione sit? Culpa iusto optio voluptas voluptate. Enim eveniet fugit iure maiores molestiae, praesentium quia.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam eligendi illum in inventore ipsum odio officiis omnis quisquam sed tempora?</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A atque esse expedita id iusto mollitia, odit sint ullam veritatis vero?</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="#statistics">Statistics</a></li>
+                <li><a href="#favorites">Favorites</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <button class="btn-ghost" onclick="openModal('modal-add')">Add teacher</button>
+        </nav>
+</footer>
+
+<div id="modal-add" class="overlay">
+    <section class="dialog">
+        <header>
+            <h3>Add Teacher</h3>
+            <button class="close-btn" onclick="openModal('modal-add')">&times;</button>
+        </header>
+
+        <form action="#" method="post">
+            <fieldset>
+                <div class="field">
+                    <label>Name
+                        <input type="text" name="full-name" placeholder="Enter name" required>
+                    </label>
+                </div>
+
+                <div class="field">
+                    <label>Speciality
+                        <select name="speciality">
+                            <option>Mathematics</option>
+                            <option>Physics</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="field field--duo">
+                    <label>Country
+                        <select name="country">
+                            <option>Ukraine</option>
+                        </select>
+                    </label>
+                    <label>City
+                        <input type="text" name="city">
+                    </label>
+                </div>
+
+                <div class="field field--duo">
+                    <label>Email
+                        <input type="email" name="email">
+                    </label>
+                    <label>Phone
+                        <input type="tel" name="phone">
+                    </label>
+                </div>
+
+                <div class="field">
+                    <label>Date of birth
+                        <input type="date" name="dob">
+                    </label>
+                </div>
+
+                <div class="field field--radio">
+                    <span>Sex</span>
+                    <label><input type="radio" name="gender" value="male" checked> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                </div>
+
+                <div class="field">
+                    <label>Background color
+                        <input type="color" name="bg-color" value="#c9a84c">
+                    </label>
+                </div>
+
+                <div class="field">
+                    <label>Notes (optional)
+                        <textarea name="comment" rows="3"></textarea>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-save">Add</button>
+            </fieldset>
+        </form>
+    </section>
+</div>
+
+<div id="modal-info" class="overlay">
+    <div class="dialog dialog--wide">
+        <header>
+            <h3>Teacher Info</h3>
+            <span class="close-btn" onclick="openModal('modal-info')">&times;</span>
+        </header>
+
+        <div class="profile-body">
+            <div class="profile-photo">
+                <img src="https://monarcheducation.co.uk/wp-content/uploads/2024/02/AdobeStock_277896574-scaled-e1709200989587.jpeg" alt="Ihor Tkachuk" class="profile-img">
+            </div>
+
+            <div class="profile-text">
+                <div class="profile-title">
+                    <h2>Ihor Tkachuk</h2>
+                    <span class="fav-toggle">&#9734;</span>
+                </div>
+
+                <div class="profile-meta">
+                    <p class="subj">Chemistry</p>
+                    <p>Kyiv, Ukraine</p>
+                    <p>35, Male</p>
+                    <a href="mailto:ihor_tkachuk@domain.com" class="mail-link">ihor_tkachuk@domain.com</a>
+                    <p class="tel">+380964993252</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-footer">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. A atque facere, hic impedit itaque molestiae sit tempore...</p>
+            <p>Aliquid asperiores hic impedit iusto natus quaerat ratione sit? Culpa iusto optio voluptas voluptate.</p>
+            <a href="#" class="map-link">toggle map</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal(id) {
+        const el = document.getElementById(id);
+        if (el) {
+            const visible = el.style.display === 'flex';
+            el.style.display = visible ? 'none' : 'flex';
+            document.body.style.overflow = visible ? 'auto' : 'hidden';
+        }
+    }
+</script>
+
+</body>
+</html>
