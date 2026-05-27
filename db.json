@@ -1,0 +1,22 @@
+{
+  "teachers": [
+    {
+      "gender": "female",
+      "full_name": "Yuliya Mandrykina",
+      "city": "Lviv",
+      "country": "Ukraine",
+      "email": "yuliya@gmail.com",
+      "b_date": "2006-08-31",
+      "age": 30,
+      "phone": "0123456789",
+      "picture_large": null,
+      "picture_thumbnail": null,
+      "id": "4Ap3BdUlE6c",
+      "favorite": false,
+      "course": "Mathematics",
+      "bg_color": "#c9a84c",
+      "note": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

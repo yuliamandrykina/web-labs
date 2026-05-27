@@ -65,8 +65,8 @@ function renderFavorites() {
     strip.innerHTML = db.filter(u => u.favorite).map(u => `
         <article class="person-card" onclick="showTeacherInfo('${u.id}')">
             <div class="pic-wrap">
-                <div class="pic-ring ${!u.picture_thumbnail ? 'monogram' : ''}">
-                    ${u.picture_thumbnail ? `<img src="${u.picture_thumbnail}">` : `<span>${getInitials(u.full_name)}</span>`}
+                <div class="pic-ring ${!u.picture_large ? 'monogram' : ''}">
+                    ${u.picture_large ? `<img src="${u.picture_large}">` : `<span>${getInitials(u.full_name)}</span>`}
                 </div>
             </div>
             <h3>${u.full_name.split(' ').join('<br>')}</h3>
